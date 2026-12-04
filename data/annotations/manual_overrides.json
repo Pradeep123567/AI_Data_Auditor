@@ -1,0 +1,10 @@
+{
+  "version": 1,
+  "exclude_boxes": [
+    {
+      "file_name": "image_004.jpg",
+      "bbox_xywh": [163.84, 565.5, 531.37, 780.07],
+      "reason": "Reviewed overlay: this box covers the computer case and other non-PCB parts in an exploded computer illustration. The separate upper box covers the motherboard and remains labeled."
+    }
+  ]
+}
