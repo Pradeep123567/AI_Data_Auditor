@@ -405,3 +405,6 @@ python agent.py
 python -u llm_auditor.py --query "How many bounding boxes are smaller than 5% of their image area, and which images contain them?"
 python -u llm_auditor.py --test
 ```
+
+<img width="467" height="222" alt="image" src="https://github.com/user-attachments/assets/e21fb202-4414-44ee-89d2-ab97cf4e99fa" />
+
