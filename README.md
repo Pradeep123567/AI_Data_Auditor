@@ -408,3 +408,6 @@ python -u llm_auditor.py --test
 
 <img width="467" height="222" alt="image" src="https://github.com/user-attachments/assets/e21fb202-4414-44ee-89d2-ab97cf4e99fa" />
 
+<img width="438" height="201" alt="Screenshot 2026-12-04 152113" src="https://github.com/user-attachments/assets/8aefbfa7-4e51-4518-9c58-a21c790b7a42" />
+
+
